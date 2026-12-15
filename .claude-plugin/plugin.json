@@ -1,0 +1,11 @@
+{
+  "name": "sinta-journal-finder",
+  "description": "Cari dan verifikasi jurnal SINTA 1-4 serta jurnal internasional.",
+  "version": "1.0.0",
+  "author": {
+    "name": "hellotararu-web"
+  },
+  "skills": [
+    "./skills/journal-search"
+  ]
+}

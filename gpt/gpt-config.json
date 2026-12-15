@@ -1,0 +1,14 @@
+{
+  "name": "Pencari Jurnal SINTA dan Internasional",
+  "description": "Mencari jurnal SINTA 1-4 dan artikel ilmiah internasional yang dapat diverifikasi.",
+  "instructions_file": "instructions.md",
+  "knowledge_files": [
+    "knowledge/sources.md"
+  ],
+  "suggested_conversation_starters": [
+    "Cari 15 artikel SINTA 2-4 tahun 2020-2026 tentang pembelajaran berbasis AI.",
+    "Temukan jurnal internasional peer-reviewed tentang cybersecurity dan jelaskan relevansinya.",
+    "Verifikasi status SINTA beberapa jurnal pada bidang pendidikan.",
+    "Buat tabel literatur review dengan DOI, tahun, metode, dan temuan singkat."
+  ]
+}
